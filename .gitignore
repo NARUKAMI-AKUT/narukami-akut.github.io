@@ -4,3 +4,5 @@ _site/
 vendor/
 .bundle/
 .claude/settings.local.json
+
+_user/
