@@ -5,6 +5,11 @@ status: released
 release_date: "2026-06-02"
 release_version: "v1.0.0"
 updates:
+  - date: "2026-12-03"
+    version: "v1.6.3"
+    items:
+      - "欧州・米国の一部の州で、広告と分析についての同意を確認するように対応"
+      - "その他、細かな改善と安定性の向上"
   - date: "2026-12-02"
     version: "v1.6.0"
     items:
