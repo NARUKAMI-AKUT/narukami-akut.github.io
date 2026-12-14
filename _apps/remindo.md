@@ -5,6 +5,12 @@ status: released
 release_date: "2026-07-17"
 release_version: "v1.0.0"
 updates:
+  - date: "2026-12-14"
+    version: "v1.7.3"
+    items:
+      - "クラッシュレポートと利用状況の送信を、設定からいつでも止められるように"
+      - "設定に「レビューを書く」と「ライセンス」を追加"
+      - "クラッシュレポートに、アカウントやプロフィールの ID を付けないように変更"
   - date: "2026-12-03"
     version: "v1.7.2"
     items:
