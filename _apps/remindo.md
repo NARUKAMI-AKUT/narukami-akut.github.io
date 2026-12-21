@@ -5,6 +5,11 @@ status: released
 release_date: "2026-07-17"
 release_version: "v1.0.0"
 updates:
+  - date: "2026-12-21"
+    version: "v1.7.6"
+    items:
+      - "はじめて使うときの流れを使いやすくしていくため、利用状況の記録を見直し（名前・やることの内容は送りません）"
+      - "利用状況の記録が正しく送られていなかった不具合を修正"
   - date: "2026-12-14"
     version: "v1.7.3"
     items:
