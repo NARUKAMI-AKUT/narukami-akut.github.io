@@ -5,6 +5,10 @@ status: released
 release_date: "2026-07-17"
 release_version: "v1.0.0"
 updates:
+  - date: "2026-12-22"
+    version: "v1.7.9"
+    items:
+      - "リマインドの通知の改善に向けて、利用状況の記録を見直し"
   - date: "2026-12-21"
     version: "v1.7.6"
     items:
